@@ -7,6 +7,7 @@ Screen-Mate is an AI-powered digital companion that intelligently observes your 
 
 Unlike traditional assistants that rely on manual commands, Screen-Mate uses OCR, YOLO-based object detection, and LLMs to analyze both textual and visual on-screen data. It then offers context-aware suggestions, task guidance, and debugging help through a minimal floating overlay interface.
 
+Demo Video Link: https://drive.google.com/file/d/1Xg1kXjGn1JUd12FcHV0g1nQtKhjeBvyy/view?usp=sharing
 ---
 
 Key Features
