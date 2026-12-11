@@ -63,10 +63,6 @@ The project follows a four-layer modular architecture:
 
 * Pranav Zaware
 * Snehal Yelwande
-* Tushar Patil
-* Pranjal Pandit
-* Anuradha Yenkikar
-* Nilesh Sable
 
 ---
 
